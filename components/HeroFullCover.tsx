@@ -4,6 +4,17 @@ import React, { useState, useEffect } from 'react';
 
 export const FULL_COVER_SLIDES = [
   {
+    id: 'facility',
+    fruit: 'Our Facility',
+    name: 'R&B Foods Shorkot Facility',
+    image: '/images/facility-5104.webp',
+    kicker: 'R&B FOODS • SHORKOT, PUNJAB • PAKISTAN',
+    title: 'Fruit Processing in Pakistan:',
+    titleHighlight: 'Welcome to R&B Foods.',
+    lead: 'Discover our Shorkot facility, where Pakistani fruit is processed into pulps and purees for food and beverage manufacturers.',
+    specs: 'Shorkot, Punjab • Industrial Fruit Pulps & Purees'
+  },
+  {
     id: 'portfolio',
     fruit: 'Full Portfolio',
     name: 'Full 5-Fruit Puree Spectrum',

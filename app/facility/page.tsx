@@ -28,6 +28,23 @@ export default function FacilityPage() {
         </div>
 
         <BertuzziTech />
+        <section className="container" style={{ paddingTop: '3rem', paddingBottom: '4rem' }} aria-labelledby="facility-gallery-title">
+          <h2 id="facility-gallery-title">A closer look at R&amp;B Foods</h2>
+          <p style={{ marginTop: '1rem', marginBottom: '2rem' }}>Explore the entrance, grounds and administration building at our Shorkot facility.</p>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))', gap: '1.5rem' }}>
+            {[
+              ['5104', 'R&B Foods administration building and forecourt'],
+              ['5106', 'A closer view of the R&B Foods administration block'],
+              ['5118', 'Panoramic view of the facility entrance'],
+              ['5115', 'R&B Foods entrance gates and approach'],
+            ].map(([id, caption]) => (
+              <figure key={id} style={{ margin: 0 }}>
+                <img src={`/images/facility-${id}.webp`} alt={caption} loading="lazy" width={1800} height={1200} style={{ width: '100%', height: 'auto', aspectRatio: '3 / 2', objectFit: 'contain', background: 'var(--color-primary-950)', borderRadius: '12px' }} />
+                <figcaption style={{ paddingTop: '0.75rem', fontSize: '0.9rem' }}>{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
       </main>
 
       <Footer />
