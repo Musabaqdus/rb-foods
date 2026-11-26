@@ -412,7 +412,7 @@ ul, ol {
 .brand-name span {
   color: inherit;
   font-weight: 700;
-  opacity: 0.9;
+  opacity: 1;
 }
 
 .brand-sub {
@@ -957,7 +957,7 @@ ul, ol {
   font-size: 0.75rem;
   color: var(--color-cream-200);
   margin: 0.15rem 0 0 0;
-  opacity: 0.9;
+  opacity: 1;
   line-height: 1.35;
 }
 
@@ -2822,6 +2822,10 @@ ul, ol {
 }
 
 .hero-fullcover-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
   position: absolute;
   inset: 0;
   background-size: cover;

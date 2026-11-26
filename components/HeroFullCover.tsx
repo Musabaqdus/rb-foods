@@ -9,7 +9,7 @@ export const FULL_COVER_SLIDES = [
     name: 'Full 5-Fruit Puree Spectrum',
     image: '/images/banner-fruit-portfolio.jpg',
     kicker: 'BERTUZZI CONTINUOUS LINE • SHORKOT, PUNJAB • 100% NON-GMO',
-    title: 'Leading Manufacturers & Exporters of',
+    title: 'Fruit Pulp Manufacturers & Exporters in Pakistan:',
     titleHighlight: 'Fruit & Vegetable Pulps.',
     lead: 'R&B Foods (Pvt.) Ltd. operates Pakistan’s premier industrial aseptic processing facility in Shorkot, Punjab. Equipped with genuine BERTUZZI (Milan, Italy) continuous lines, delivering single-strength and concentrated fruit purees in 210kg aseptic steel drums to multinational beverage, dairy, and confectionery brands.',
     specs: '5 Varietals • 210 KG Aseptic Steel Drums • Ambient Sterile Shelf Life 18–24 Months'
@@ -68,17 +68,6 @@ export const FULL_COVER_SLIDES = [
     titleHighlight: 'Pakistani Falsa Pulp.',
     lead: 'Unique tart-sweet wild berry puree native to South Asia. Naturally rich in polyphenols and anthocyanins, providing deep royal purple color and crisp tart refreshment for innovative functional beverages and artisanal sorbets.',
     specs: 'Typical Brix 8°–12° • Deep Natural Purple • Zero Reconstitution'
-  },
-  {
-    id: 'plant',
-    fruit: 'BERTUZZI Plant',
-    name: 'Shorkot Continuous Industrial Facility',
-    image: '/images/plant-processing-line.jpeg',
-    kicker: 'ITALIAN BERTUZZI LINE • 35,000 MT ANNUAL INTAKE • SHORKOT',
-    title: 'State-of-the-Art Processing:',
-    titleHighlight: 'Engineered by BERTUZZI Milan.',
-    lead: 'Three-tier optical washing, cold destoning, vacuum de-aeration, high-temperature short-time (HTST) tubular flash sterilization, and Class 100 laminar cleanroom aseptic filling into 210kg steel export drums.',
-    specs: '100% Continuous Flow • SCADA Monitored CCPs • Automated CIP / SIP Cycles'
   }
 ];
 
@@ -128,10 +117,10 @@ export default function HeroFullCover() {
     >
       {/* Background Image Slides with Smooth Cross-Fade */}
       {FULL_COVER_SLIDES.map((s, idx) => (
-        <div
+        <img
           key={s.id}
           className={`hero-fullcover-bg ${idx === currentSlide ? 'is-active' : ''}`}
-          style={{ backgroundImage: `url('${s.image}')` }}
+          src={s.image} alt="" loading="eager"
           aria-hidden="true"
         />
       ))}

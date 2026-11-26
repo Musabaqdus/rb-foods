@@ -6,7 +6,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.rbfoods.com.pk'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'R&B Foods (Pvt.) Ltd | Industrial Fruit Purees & Aseptic Concentrates',
+    default: 'Fruit Pulp Manufacturer & Exporter in Pakistan | R&B Foods',
     template: '%s | R&B Foods (Pvt.) Ltd'
   },
   description: 'Pakistan’s benchmark agro-industrial fruit processing enterprise in Shorkot, Punjab. Operating genuine BERTUZZI (Milan, Italy) continuous aseptic lines for Chaunsa mango pulp, guava pulp, peach, and tomato paste in 200kg, 210kg & 220kg steel drums for multinational B2B beverage & food manufacturers.',
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: 'R&B Foods (Pvt.) Ltd | Industrial Fruit Purees & Aseptic Concentrates',
+    title: 'Fruit Pulp Manufacturer & Exporter in Pakistan | R&B Foods',
     description: 'Genuine BERTUZZI (Milan, Italy) continuous aseptic lines in Shorkot, Punjab. Exporting premium Chaunsa mango pulp, guava pulp, peach, and tomato concentrates in 210kg, 200kg & 220kg steel drums to global beverage manufacturers.',
     url: siteUrl,
     siteName: 'R&B Foods (Pvt.) Ltd',
