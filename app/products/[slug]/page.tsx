@@ -21,7 +21,16 @@ export default async function ProductPage({ params }: Props) {
   const p = RB_PRODUCTS.find(p => p.id === slug);
   if (!p) notFound();
   const rows = [['Typical Brix', p.specs.typicalBrix], ['Acidity', p.specs.acidity], ['pH', p.specs.ph], ['Packaging', p.specs.packaging], ['Storage', p.specs.storageTemp], ['Shelf life', p.specs.shelfLife], ['Season', p.specs.season]];
-  const schema = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.overview, image: `${siteUrl}${p.image}`, url: `${siteUrl}/products/${p.id}`, brand: { '@type': 'Brand', name: 'R&B Foods' }, additionalProperty: rows.map(([name,value]) => ({ '@type': 'PropertyValue', name, value })) };
+  // Quote-only ingredients have no public offer price or customer ratings.
+  // Describe the page and its breadcrumbs without claiming Product rich-result eligibility.
+  const schema = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebPage', name: `${p.name} Supplier in Pakistan`, description: p.overview, url: `${siteUrl}/products/${p.id}`, primaryImageOfPage: { '@type': 'ImageObject', url: `${siteUrl}${p.image}` } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
+      { '@type': 'ListItem', position: 2, name: 'Fruit pulps & concentrates', item: `${siteUrl}/purees` },
+      { '@type': 'ListItem', position: 3, name: p.name, item: `${siteUrl}/products/${p.id}` }
+    ] }
+  ] };
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
     <header className="container" style={{ padding: '1.5rem' }}><Link href="/">R&amp;B Foods</Link> · <Link href="/purees">Product catalog</Link> · <Link href="/facility">Our facility</Link> · <Link href="/rfq">Contact export desk</Link></header>

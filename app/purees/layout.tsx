@@ -47,45 +47,8 @@ export default function PureesLayout({
     itemListElement: RB_PRODUCTS.map((prod, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      item: {
-        '@type': 'Product',
-        name: prod.name,
-        image: `${siteUrl}${prod.image}`,
-        description: prod.tagline,
-        category: prod.category,
-        brand: {
-          '@type': 'Brand',
-          name: 'R&B Foods (Pvt.) Ltd.',
-        },
-        url: `${siteUrl}/products/${prod.id}`,
-        additionalProperty: [
-          {
-            '@type': 'PropertyValue',
-            name: 'Botanical Name',
-            value: prod.botanical,
-          },
-          {
-            '@type': 'PropertyValue',
-            name: 'Typical Brix',
-            value: prod.specs.typicalBrix,
-          },
-          {
-            '@type': 'PropertyValue',
-            name: 'Packaging',
-            value: prod.specs.packaging,
-          },
-          {
-            '@type': 'PropertyValue',
-            name: 'Shelf Life',
-            value: prod.specs.shelfLife,
-          },
-          {
-            '@type': 'PropertyValue',
-            name: 'Storage Temperature',
-            value: prod.specs.storageTemp,
-          },
-        ],
-      },
+      name: prod.name,
+      url: `${siteUrl}/products/${prod.id}`,
     })),
   };
 
