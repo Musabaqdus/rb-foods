@@ -1,3 +1,4 @@
+import { RB_PRODUCTS } from '../data/products';
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -5,6 +6,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
   return [
+    ...RB_PRODUCTS.map(p => ({ url: `${baseUrl}/products/${p.id}`, changeFrequency: 'monthly' as const, priority: 0.8 })),
+    { url: `${baseUrl}/buying-guide`, changeFrequency: 'monthly' as const, priority: 0.7 },
     {
       url: `${baseUrl}/`,
       lastModified,

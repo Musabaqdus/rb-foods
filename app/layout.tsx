@@ -138,11 +138,7 @@ const websiteSchema = {
   '@type': 'WebSite',
   name: 'R&B Foods',
   url: siteUrl,
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: `${siteUrl}/purees?q={search_term_string}`,
-    'query-input': 'required name=search_term_string',
-  },
+
 };
 
 export default function RootLayout({

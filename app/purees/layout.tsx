@@ -57,17 +57,7 @@ export default function PureesLayout({
           '@type': 'Brand',
           name: 'R&B Foods (Pvt.) Ltd.',
         },
-        offers: {
-          '@type': 'Offer',
-          availability: 'https://schema.org/InStock',
-          priceCurrency: 'USD',
-          price: '0',
-          priceSpecification: {
-            '@type': 'PriceSpecification',
-            priceCurrency: 'USD',
-            description: 'Custom B2B contract pricing based on volume (MT) and FOB/CIF delivery terms',
-          },
-        },
+        url: `${siteUrl}/products/${prod.id}`,
         additionalProperty: [
           {
             '@type': 'PropertyValue',

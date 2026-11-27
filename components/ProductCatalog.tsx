@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import React, { useState } from 'react';
 import { RB_PRODUCTS, Product } from '../data/products';
 
@@ -178,7 +179,7 @@ export default function ProductCatalog({ onOpenSpec, onSelectRfq }: ProductCatal
               </div>
               <div className="product-card-body">
                 <span className="product-card-botanical">{product.botanical}</span>
-                <h3 className="product-card-title">{product.name}</h3>
+                <h3 className="product-card-title"><Link href={`/products/${product.id}`}>{product.name}</Link></h3>
                 <p className="product-card-tagline">{product.overview}</p>
 
                 <div className="product-card-footer">

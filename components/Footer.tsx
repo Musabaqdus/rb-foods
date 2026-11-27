@@ -29,14 +29,14 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-heading">Products Portfolio</h4>
             <ul className="footer-links-list">
-              <li><a href="/purees">Chaunsa Mango Pulp</a></li>
+              <li><a href="/products/chaunsa-mango">Chaunsa Mango Pulp</a></li>
               <li><a href="/purees">Chaunsa Concentrate (28-30° Brix)</a></li>
-              <li><a href="/purees">Guava Pulp Aseptic</a></li>
+              <li><a href="/products/white-guava">Guava Pulp Aseptic</a></li>
               <li><a href="/purees">Sindhri &amp; Desi Mango Pulp</a></li>
               <li><a href="/purees">Peach Puree &amp; Concentrate</a></li>
-              <li><a href="/purees">Falsa Puree Aseptic</a></li>
-              <li><a href="/purees">Fresh Strawberry Puree</a></li>
-              <li><a href="/purees">Tomato Paste (28-30° Brix)</a></li>
+              <li><a href="/products/falsa-puree">Falsa Puree Aseptic</a></li>
+              <li><a href="/products/strawberry-puree">Fresh Strawberry Puree</a></li>
+              <li><a href="/products/tomato-paste">Tomato Paste (28-30° Brix)</a></li>
             </ul>
           </div>
 
@@ -44,8 +44,8 @@ export default function Footer() {
           <div className="footer-col">
             <h4 className="footer-heading">Industrial Facility</h4>
             <ul className="footer-links-list">
-              <li><a href="#engineering">Bertuzzi Processing Line</a></li>
-              <li><a href="#laboratory">In-House QA / QC Lab</a></li>
+              <li><a href="/facility">Bertuzzi Processing Line</a></li><li><a href="/buying-guide">Fruit Pulp Buying Guide</a></li>
+              <li><a href="/quality">In-House QA / QC Lab</a></li>
               <li><a href="#seasonality">Fruit Harvest Calendar</a></li>
               <li><a href="#packaging">210 kg Steel Drum Specs</a></li>
               <li><a href="#leadership">Corporate Governance</a></li>
