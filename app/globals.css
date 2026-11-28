@@ -3402,3 +3402,14 @@ ul, ol {
 .product-details-link { display: flex; justify-content: space-between; align-items: center; padding: .8rem 0; margin: .5rem 0; border-top: 1px solid var(--color-cream-200); color: var(--color-primary-900); font-size: .85rem; font-weight: 700; }
 .product-details-link:hover, .product-card-title a:hover { color: var(--color-gold-700); }
 .product-card a:focus-visible { outline: 3px solid var(--color-gold-500); outline-offset: 4px; border-radius: 4px; }
+
+.catalog-page > .container:first-child { padding-top: 1.25rem !important; font-size: .8rem; }
+.catalog-intro { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-top: 2.5rem; padding-bottom: 2rem; }
+.catalog-intro > div { max-width: 730px; }
+.catalog-intro h1 { font-family: var(--font-display); font-size: clamp(2rem,3.2vw,3rem); line-height: 1.15; margin: .6rem 0 1rem; }
+.catalog-intro p { font-size: .96rem; color: #637064; line-height: 1.75; margin: 0; }
+.catalog-intro > .btn { flex-shrink: 0; font-size: .82rem; }
+.catalog-page #purees { padding-top: 0; }
+.catalog-page .product-tabs-wrapper { justify-content: flex-start !important; margin: 0 0 1.75rem; padding-bottom: 1.25rem; border-bottom: 1px solid #e0e5dc; }
+.catalog-page .product-tabs-wrapper .tab-btn { font-size: .8rem; padding: .65rem 1rem; }
+@media(max-width: 800px) { .catalog-intro { flex-direction: column; align-items: flex-start; gap: 1.2rem; padding-top: 1.75rem; } }

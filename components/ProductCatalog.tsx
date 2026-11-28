@@ -115,14 +115,6 @@ export default function ProductCatalog({ onOpenSpec, onSelectRfq }: ProductCatal
   return (
     <section className="section" id="purees">
       <div className="container">
-        <div className="section-header text-center reveal is-visible">
-          <span className="section-kicker">Industrial Specification Portfolio</span>
-          <h2 className="section-title">Aseptic Fruit Pulps &amp; Concentrates</h2>
-          <p className="section-desc">
-            R&amp;B Foods (Pvt.) Ltd. manufactures premium single-strength and concentrated fruit pulps from mature Pakistani crops. Packed in export-ready 200kg, 210kg and 220kg aseptic steel drums and specialized bulk formats.
-          </p>
-        </div>
-
         {/* Filter Tabs */}
         <div className="product-tabs-wrapper reveal is-visible" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>
           <button
