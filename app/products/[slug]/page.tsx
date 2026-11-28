@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { RB_PRODUCTS } from '../../../data/products';
 import Footer from '../../../components/Footer';
+import PageNavigation from '../../../components/PageNavigation';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.rbfoods.com.pk';
 type Props = { params: Promise<{ slug: string }> };
@@ -33,14 +34,22 @@ export default async function ProductPage({ params }: Props) {
   ] };
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
-    <header className="container" style={{ padding: '1.5rem' }}><Link href="/">R&amp;B Foods</Link> · <Link href="/purees">Product catalog</Link> · <Link href="/facility">Our facility</Link> · <Link href="/rfq">Contact export desk</Link></header>
-    <main className="container product-detail">
+    <PageNavigation />
+    <main className="container product-detail ingredient-page">
       <nav aria-label="Breadcrumb"><Link href="/">Home</Link> / <Link href="/purees">Fruit pulps &amp; concentrates</Link> / {p.name}</nav>
+      <div className="ingredient-hero">
+      <div className="ingredient-hero-copy">
+      <span className="section-kicker">PAKISTAN ORIGIN · INDUSTRIAL INGREDIENTS</span>
       <h1>{p.name} Supplier in Pakistan</h1>
       <p>R&amp;B Foods supplies {p.name.toLowerCase()} from Shorkot, Pakistan for industrial ingredient procurement. Start with the specification below, then confirm your recipe requirements, pack format, availability and delivery terms with our team.</p>
+      <Link className="btn btn-gold" href={`/rfq?product=${encodeURIComponent(p.name)}`}>Request pricing &amp; samples ↗</Link>
+      <div className="ingredient-facts"><div><span>Typical Brix</span><strong>{p.specs.typicalBrix}</strong></div><div><span>Origin</span><strong>Pakistan</strong></div></div>
+      </div>
+      <figure className="ingredient-hero-image"><img src={p.image} alt={p.name} width={800} height={600} /><figcaption>{p.name} · R&amp;B Foods</figcaption></figure>
+      </div>
       <nav aria-label="On this page"><a href="#specifications">Specifications</a> · <a href="#applications">Applications</a> · <a href="#product-questions">Buyer questions</a> · <a href="#quotation">Pricing and samples</a></nav>
+      <div className="ingredient-body">
       <p>{p.overview}</p>
-      <img src={p.image} alt={p.name} width={800} height={600} style={{ width: '100%', maxWidth: 640, height: 'auto', borderRadius: 12 }} />
       <h2 id="specifications">Technical specifications and packaging</h2>
       <p>Use these indicative parameters to shortlist your ingredient. Confirm the latest approved specification, availability and batch certificate of analysis with our team before ordering.</p>
       <table><caption>{p.name}: procurement specifications</caption><tbody>{rows.map(([name,value]) => <tr key={name}><th scope="row">{name}</th><td>{value}</td></tr>)}</tbody></table>
@@ -59,6 +68,7 @@ export default async function ProductPage({ params }: Props) {
       <p>Compare the approved specification with your recipe requirements, including Brix, acidity, colour and consistency. Confirm shelf life and storage conditions for the agreed pack, and request current certification documents where required by your market.</p>
       <p><Link href="/packaging">Review bulk packaging</Link> · <Link href="/quality">Quality assurance</Link> · <Link href="/harvest">Harvest calendar</Link> · <Link href="/buying-guide">Fruit pulp buying guide</Link></p>
       <h2>Related ingredients</h2><ul>{RB_PRODUCTS.filter(x => x.category === p.category && x.id !== p.id).map(x => <li key={x.id}><Link href={`/products/${x.id}`}>{x.name}</Link></li>)}</ul>
+      </div>
     </main><Footer />
   </>;
 }

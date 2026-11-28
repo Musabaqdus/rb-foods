@@ -3355,3 +3355,45 @@ ul, ol {
 .buyer-questions { padding-top: 2rem; padding-bottom: 3rem; }
 .buyer-questions h2 { font-size: 1.8rem; margin-bottom: 1.5rem; }
 .buyer-questions h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; }
+
+/* Buyer guidance follows the site's cream, forest and brass visual system. */
+.sourcing-hub { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.sourcing-hub h2 { font-family: var(--font-display); font-size: clamp(1.75rem, 3vw, 2.5rem); max-width: 750px; line-height: 1.2; margin-bottom: 1rem; }
+.sourcing-hub > p { max-width: 780px; color: var(--color-charcoal-600); line-height: 1.8; font-size: 1rem; }
+.sourcing-hub ul { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; list-style: none; padding: 0; margin: 1.75rem 0 0; }
+.sourcing-hub li a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 100%; padding: 1.4rem; border: 1px solid #dfE4dd; background: white; border-radius: 12px; font-size: .95rem; line-height: 1.5; font-weight: 600; text-decoration: none; transition: border-color .2s, transform .2s; }
+.sourcing-hub li a::after { content: '↗'; color: var(--color-gold-700); font-size: 1.3rem; }
+.sourcing-hub li a:hover { border-color: var(--color-gold-500); transform: translateY(-3px); }
+.sourcing-hub li:last-child a { background: var(--color-primary-950); color: white; }
+.ingredient-page { max-width: 1240px; padding-top: 1.5rem; }
+.ingredient-page > nav[aria-label="Breadcrumb"] { font-size: .8rem; color: #657168; line-height: 1.6; margin-bottom: 2rem; }
+.ingredient-page > nav[aria-label="Breadcrumb"] a { text-decoration: none; }
+.ingredient-hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; margin-bottom: 2.5rem; }
+.ingredient-hero-copy h1 { font-family: var(--font-display); font-size: clamp(2rem,3.4vw,3.2rem); line-height: 1.12; letter-spacing: -.025em; margin: 1rem 0 1.25rem; }
+.ingredient-hero-copy > p { font-size: .98rem; line-height: 1.8; color: #58655c; }
+.ingredient-hero-copy .btn { margin: .5rem 0 1.5rem; font-size: .85rem; }
+.ingredient-hero-image { margin: 0; border-radius: 20px; overflow: hidden; background: #eceddf; border: 1px solid #e2e5da; }
+.ingredient-hero-image img { width: 100%; height: 430px; object-fit: cover; display: block; }
+.ingredient-hero-image figcaption { padding: 1rem 1.4rem; font-size: .78rem; letter-spacing: .04em; color: #566251; }
+.ingredient-facts { display: flex; gap: 3rem; border-top: 1px solid #dde2d9; padding-top: 1rem; }
+.ingredient-facts span { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .1em; color: #758071; margin-bottom: .3rem; }
+.ingredient-facts strong { font-size: 1rem; }
+.ingredient-page > nav[aria-label="On this page"] { display: flex; flex-wrap: wrap; gap: .65rem; padding: 1rem; border: 1px solid #e1e5dc; border-radius: 12px; background: white; font-size: 0; }
+.ingredient-page > nav[aria-label="On this page"] a { font-size: .8rem; padding: .65rem 1rem; border-radius: 7px; background: #f2f4ec; text-decoration: none; font-weight: 600; }
+.ingredient-page > nav[aria-label="On this page"] a:hover { background: #e6ebdf; }
+.ingredient-body { max-width: 900px; margin: 2.5rem auto 0; font-size: .96rem; }
+.ingredient-body h2 { font-family: var(--font-display); margin-top: 3rem; font-size: 1.8rem; scroll-margin-top: 120px; }
+.ingredient-body h3 { font-size: 1.05rem; margin: 1.75rem 0 .6rem; }
+.ingredient-body table { background: white; border: 1px solid #e0e5da; border-radius: 12px; overflow: hidden; }
+.ingredient-body th { width: 32%; background: #f0f3ea; font-size: .85rem; }
+.ingredient-body td { font-size: .9rem; }
+.ingredient-body th, .ingredient-body td { padding: 1rem 1.2rem; }
+.buyer-intro { border-bottom: 1px solid #e4e7de; padding-top: 2.5rem; padding-bottom: 2rem; }
+.buyer-intro h1 { font-family: var(--font-display); font-size: clamp(1.9rem,3vw,2.8rem); max-width: 800px; }
+.buyer-intro p { font-size: .98rem; color: #58655c; }
+.buyer-intro > a { display: inline-block; font-size: .8rem; font-weight: 600; color: var(--color-gold-700); text-decoration: none; }
+.buyer-questions > div { padding: 1.25rem 1.5rem; background: white; border: 1px solid #e1e5dc; border-radius: 12px; margin-bottom: .8rem; }
+.buyer-questions > div h3 { margin: 0 0 .6rem; font-size: 1rem; }
+.buyer-questions > div p { font-size: .92rem; margin: 0; color: #58655c; }
+@media(max-width: 800px) { .ingredient-hero { grid-template-columns: 1fr; gap: 1.5rem; } .ingredient-hero-image img { height: 300px; } .sourcing-hub ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 480px) { .sourcing-hub ul { grid-template-columns: 1fr; } .ingredient-hero-image img { height: 250px; } .ingredient-page > nav[aria-label="On this page"] a { padding: .6rem; } .ingredient-body th, .ingredient-body td { padding: .8rem; } }
