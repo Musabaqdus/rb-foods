@@ -3397,3 +3397,8 @@ ul, ol {
 .buyer-questions > div p { font-size: .92rem; margin: 0; color: #58655c; }
 @media(max-width: 800px) { .ingredient-hero { grid-template-columns: 1fr; gap: 1.5rem; } .ingredient-hero-image img { height: 300px; } .sourcing-hub ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media(max-width: 480px) { .sourcing-hub ul { grid-template-columns: 1fr; } .ingredient-hero-image img { height: 250px; } .ingredient-page > nav[aria-label="On this page"] a { padding: .6rem; } .ingredient-body th, .ingredient-body td { padding: .8rem; } }
+
+.product-card-img-wrap { display: block; }
+.product-details-link { display: flex; justify-content: space-between; align-items: center; padding: .8rem 0; margin: .5rem 0; border-top: 1px solid var(--color-cream-200); color: var(--color-primary-900); font-size: .85rem; font-weight: 700; }
+.product-details-link:hover, .product-card-title a:hover { color: var(--color-gold-700); }
+.product-card a:focus-visible { outline: 3px solid var(--color-gold-500); outline-offset: 4px; border-radius: 4px; }

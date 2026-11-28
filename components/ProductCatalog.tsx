@@ -173,16 +173,17 @@ export default function ProductCatalog({ onOpenSpec, onSelectRfq }: ProductCatal
         <div className="products-grid" id="products-grid-container">
           {filtered.map((product) => (
             <article className="product-card reveal reveal-scale is-visible" key={product.id}>
-              <div className="product-card-img-wrap">
+              <Link href={`/products/${product.id}`} className="product-card-img-wrap" aria-label={`View ${product.name} details`}>
                 <img src={product.image} alt={product.name} loading="lazy" />
                 <span className="product-card-badge">{product.badge}</span>
-              </div>
+              </Link>
               <div className="product-card-body">
                 <span className="product-card-botanical">{product.botanical}</span>
                 <h3 className="product-card-title"><Link href={`/products/${product.id}`}>{product.name}</Link></h3>
                 <p className="product-card-tagline">{product.overview}</p>
 
-                <div className="product-card-footer">
+                <Link href={`/products/${product.id}`} className="product-details-link">View product details <span aria-hidden="true">↗</span></Link>
+                    <div className="product-card-footer">
                   <button
                     type="button"
                     className="btn-spec-view"
