@@ -37,13 +37,22 @@ export default async function ProductPage({ params }: Props) {
     <main className="container product-detail">
       <nav aria-label="Breadcrumb"><Link href="/">Home</Link> / <Link href="/purees">Fruit pulps &amp; concentrates</Link> / {p.name}</nav>
       <h1>{p.name} Supplier in Pakistan</h1>
+      <p>R&amp;B Foods supplies {p.name.toLowerCase()} from Shorkot, Pakistan for industrial ingredient procurement. Start with the specification below, then confirm your recipe requirements, pack format, availability and delivery terms with our team.</p>
+      <nav aria-label="On this page"><a href="#specifications">Specifications</a> · <a href="#applications">Applications</a> · <a href="#product-questions">Buyer questions</a> · <a href="#quotation">Pricing and samples</a></nav>
       <p>{p.overview}</p>
       <img src={p.image} alt={p.name} width={800} height={600} style={{ width: '100%', maxWidth: 640, height: 'auto', borderRadius: 12 }} />
-      <h2>Technical specifications and packaging</h2>
+      <h2 id="specifications">Technical specifications and packaging</h2>
       <p>Use these indicative parameters to shortlist your ingredient. Confirm the latest approved specification, availability and batch certificate of analysis with our team before ordering.</p>
       <table><caption>{p.name}: procurement specifications</caption><tbody>{rows.map(([name,value]) => <tr key={name}><th scope="row">{name}</th><td>{value}</td></tr>)}</tbody></table>
-      <h2>Food and beverage applications</h2><p>{p.specs.applications}</p>
-      <h2>Request a bulk supply quotation</h2>
+      <h2 id="applications">Food and beverage applications</h2><p>{p.specs.applications}</p>
+      <h2 id="product-questions">Questions about {p.name.toLowerCase()}</h2>
+      <h3>What does the Brix value tell me?</h3><p>Brix is used to describe soluble solids. The listed typical Brix for this ingredient is {p.specs.typicalBrix}; compare it with acidity and consistency rather than treating Brix alone as a measure of flavour or overall quality.</p>
+      <h3>How should this ingredient be stored?</h3><p>The catalog lists {p.specs.storageTemp} and a shelf life of {p.specs.shelfLife}. Confirm these conditions for the agreed product and unopened pack. Request separate handling instructions after opening; unopened shelf life does not apply to an opened or damaged pack.</p>
+      <h3>Which characteristics should my formulation team compare?</h3><ul><li>Colour: {p.specs.color}</li><li>Flavour: {p.specs.flavor}</li><li>Consistency: {p.specs.consistency}</li><li>Acidity: {p.specs.acidity}; pH: {p.specs.ph}</li></ul>
+      <p>These catalog values are indicative. Evaluate a representative sample in your own recipe and confirm acceptance limits in the approved specification.</p>
+      <h3>{p.category === 'mango' ? 'How should I compare mango varieties?' : p.category === 'concentrate' ? 'Can concentrate replace single-strength pulp?' : p.category === 'tomato' ? 'What should I check for a tomato-based recipe?' : 'Can this ingredient be used in every fruit recipe?'}</h3>
+      <p>{p.category === 'mango' ? 'Compare variety-specific samples for aroma, sweetness-acidity balance, colour and consistency. Ask whether the proposed batch and specification suit your beverage, dairy or dessert application; variety names alone do not establish performance.' : p.category === 'concentrate' ? 'Do not substitute by weight alone. Discuss target soluble solids, dilution and finished-product performance with your formulation team, and validate a trial against the agreed specification.' : p.category === 'tomato' ? 'Agree soluble solids, acidity, consistency and the processing characteristics required by your sauce or other application. Confirm suitability through the technical data sheet and production trials.' : 'Suitability depends on the formulation and process. Check acidity, colour, consistency and the effects of your processing conditions with a sample before committing to bulk procurement.'}</p>
+      <h2 id="quotation">Request a bulk supply quotation</h2>
       <p>Tell us your required quantity in metric tonnes, delivery destination, target Brix, packaging and delivery schedule. Ask for a sample for formulation trials and confirm pricing and delivery terms for your order.</p>
       <Link className="btn btn-gold" href={`/rfq?product=${encodeURIComponent(p.name)}`}>Request {p.name} pricing &amp; samples</Link>
       <h2>What should buyers check before ordering?</h2>

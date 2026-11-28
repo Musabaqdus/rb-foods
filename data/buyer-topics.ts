@@ -1,0 +1,33 @@
+export const BUYER_TOPICS = {
+  purees: { title: 'Fruit pulps, purees and concentrates from Pakistan', answer: 'R&B Foods supplies fruit ingredients for food and beverage manufacturing from Shorkot, Punjab. Compare the fruit, variety, processing format and approved specification before requesting bulk pricing.', questions: [
+    ['How do I choose between pulp and concentrate?', 'Start with the target recipe and required soluble solids. Concentrate and single-strength pulp are different specifications; compare Brix, acidity, consistency and flavour using samples rather than substituting by weight alone.'],
+    ['Which information helps shortlist a product?', 'Check variety, Brix, pH, acidity, colour, consistency, ingredients, pack size and storage conditions. Ask for the latest technical data sheet and confirm batch requirements with the export desk.'],
+    ['Can I buy a small retail pack?', 'This catalog is intended for industrial procurement. Ask the team to confirm current minimum order quantities, sample arrangements and packaging availability; no retail pack or minimum is guaranteed by the catalog.']
+  ] },
+  facility: { title: 'Fruit processing facility in Shorkot, Punjab', answer: 'Our facility information helps procurement teams understand the processing equipment and production stages behind R&B Foods fruit ingredients. For supplier approval, request current process and traceability documentation for the product you intend to buy.', questions: [
+    ['What should a buyer verify about the processing line?', 'Discuss fruit reception, washing, refining, heat treatment, filling and cleaning controls. Confirm the process used for your selected ingredient rather than assuming every product follows identical settings.'],
+    ['Does equipment alone prove product compliance?', 'No. Equipment details should be considered alongside the approved specification, batch testing, traceability and current audit documents. Your own supplier approval requirements determine the evidence needed.']
+  ] },
+  quality: { title: 'Quality assurance for bulk fruit ingredients', answer: 'Evaluate a fruit ingredient against an approved technical specification and the certificate of analysis for the supplied batch. Review the relevant chemical, microbiological and sensory requirements before releasing an order for production.', questions: [
+    ['What is the difference between a specification and a COA?', 'A technical specification sets the agreed product limits and characteristics. A certificate of analysis reports the results for a particular batch. Request both and check that the batch reference matches the delivery.'],
+    ['Which tests matter for formulation?', 'Depending on the ingredient, review Brix, pH, acidity, consistency, colour and microbiological parameters. Your quality team should agree methods and acceptance limits before procurement.'],
+    ['How do I verify certification claims?', 'Request the current certificate and check its issuer, validity, site address and product scope against your purchasing requirements. Website descriptions do not replace current certification documents.']
+  ] },
+  packaging: { title: 'Bulk fruit pulp packaging and delivery planning', answer: 'Choose packaging against the approved product specification, destination and handling requirements. Confirm net weight, storage conditions and delivery terms in the quotation before planning warehouse space or a shipment.', questions: [
+    ['Does an aseptic pack always mean ambient storage?', 'Use the storage temperature and unopened shelf life stated in the approved specification for that exact product and pack. Do not extend those conditions to damaged or opened packaging.'],
+    ['How many drums fit in a container?', 'Use the online calculator for preliminary planning only. Actual loading depends on drum dimensions, net and gross weight, palletisation, container payload and carrier restrictions; obtain a confirmed loading plan.'],
+    ['What should be agreed for export delivery?', 'Specify the named destination, requested delivery term, quantity, packaging and schedule. Confirm responsibilities, freight and documentation in the written quotation.']
+  ] },
+  harvest: { title: 'Plan fruit pulp procurement around crop seasons', answer: 'Harvest timing helps buyers plan samples, production trials and bulk supply requirements. A crop calendar is a planning reference; it does not confirm current stock, a production slot or a delivery date.', questions: [
+    ['Can pulp be supplied outside the fruit harvest?', 'Ask for current stock, production date, remaining shelf life and storage conditions for the selected pack. Harvest dates alone do not determine whether suitable inventory is available.'],
+    ['When should I discuss a forward requirement?', 'Share your forecast and target delivery dates early enough for sample evaluation, specification agreement and production planning. Confirm availability and lead time for the specific order rather than relying on a fixed general estimate.']
+  ] },
+  about: { title: 'About R&B Foods and supplier approval', answer: 'R&B Foods (Pvt.) Ltd. is a fruit processing business in Shorkot, Punjab, Pakistan. This page introduces company leadership; procurement teams can use the linked facility, quality and product information to begin supplier evaluation.', questions: [
+    ['What should I request for supplier onboarding?', 'Ask for company details, the relevant product specification, current certification documents, traceability information and a commercial quotation. Confirm any destination-specific requirements with your own compliance team.'],
+    ['How do I contact the right team?', 'Use the quotation page for product, sample and bulk supply enquiries. Include the ingredient, quantity, delivery destination and your company contact details so the enquiry can be assessed.']
+  ] },
+  rfq: { title: 'Request fruit pulp pricing and samples', answer: 'For a useful quotation, provide the ingredient, required specification, volume, packaging, destination and delivery dates. Pricing, sample arrangements, minimum quantity and lead time are confirmed individually for each enquiry.', questions: [
+    ['Why is there no fixed public price?', 'Bulk ingredient quotations depend on the product specification, quantity, packaging, availability and delivery terms. Compare quotations on the same basis and confirm validity before ordering.'],
+    ['What should I send for a sample request?', 'Include your application, target Brix or approved specification, trial quantity and delivery address. Discuss the sample format, availability and any charges with the team before dispatch.']
+  ] }
+} as const;

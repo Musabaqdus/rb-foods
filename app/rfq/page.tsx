@@ -1,4 +1,6 @@
 'use client';
+import BuyerTopics from '../../components/BuyerTopics';
+
 
 import React, { useState, useEffect, Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
@@ -15,7 +17,8 @@ function RFQContent() {
   const initialProduct = searchParams.get('product') || 'Chaunsa Mango Pulp Aseptic';
 
   return (
-    <main style={{ paddingTop: '1rem' }}>
+    <div style={{ paddingTop: '1rem' }}>
+
       <div className="container" style={{ paddingTop: '1.5rem', paddingBottom: '0.5rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', color: 'var(--color-charcoal-600)' }}>
           <Link href="/" style={{ color: 'var(--color-gold-700)', fontWeight: 600 }}>Home</Link>
@@ -25,7 +28,8 @@ function RFQContent() {
       </div>
 
       <RFQCalculator initialProduct={initialProduct} key={initialProduct} />
-    </main>
+
+      </div>
   );
 }
 
@@ -38,9 +42,10 @@ export default function RFQPage() {
       <Navbar onOpenDrawer={() => setIsDrawerOpen(true)} />
       <MobileDrawer isOpen={isDrawerOpen} onClose={() => setIsDrawerOpen(false)} />
 
+      <main><BuyerTopics topic="rfq" intro />
       <Suspense fallback={<div style={{ padding: '4rem', textAlign: 'center' }}>Loading RFQ Desk...</div>}>
         <RFQContent />
-      </Suspense>
+      </Suspense><BuyerTopics topic="rfq" /></main>
 
       <Footer />
       <WhatsAppFloating />

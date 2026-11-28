@@ -61,6 +61,11 @@ export default function Home() {
       <main>
         {/* 3. Full-Bleed Panoramic Hero Showcase with Ken Burns Dynamic Motion */}
         <HeroFullCover />
+        <section className="container buyer-questions" aria-labelledby="sourcing-title">
+          <h2 id="sourcing-title">Source fruit ingredients for your next production run</h2>
+          <p>R&amp;B Foods supplies fruit pulps, purees and concentrates from Shorkot, Punjab for industrial food and beverage procurement. Choose your ingredient, compare specifications and discuss samples, packaging and delivery requirements with our team.</p>
+          <ul><li><Link href="/purees">Compare fruit varieties and ingredient specifications</Link></li><li><Link href="/buying-guide">Understand pulp, concentrate and purchasing requirements</Link></li><li><Link href="/quality">Review quality assurance and batch documentation</Link></li><li><Link href="/packaging">Plan packaging, storage and shipment requirements</Link></li><li><Link href="/rfq">Request a quotation for your application</Link></li></ul>
+        </section>
 
         {/* 4. Multinational Buyer Marquee */}
         <ClientMarquee />

@@ -1,4 +1,6 @@
 'use client';
+import BuyerTopics from '../../components/BuyerTopics';
+
 
 import React, { useState } from 'react';
 import TopProcurementBar from '../../components/TopProcurementBar';
@@ -19,6 +21,7 @@ export default function QualityPage() {
       <MobileDrawer isOpen={isDrawerOpen} onClose={() => setIsDrawerOpen(false)} />
 
       <main style={{ paddingTop: '1rem' }}>
+      <BuyerTopics topic="quality" intro />
         <div className="container" style={{ paddingTop: '1.5rem', paddingBottom: '0.5rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.85rem', color: 'var(--color-charcoal-600)' }}>
             <Link href="/" style={{ color: 'var(--color-gold-700)', fontWeight: 600 }}>Home</Link>
@@ -28,6 +31,7 @@ export default function QualityPage() {
         </div>
 
         <QualityLabTour />
+      <BuyerTopics topic="quality" />
       </main>
 
       <Footer />

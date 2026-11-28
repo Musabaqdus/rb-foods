@@ -3347,3 +3347,11 @@ ul, ol {
 .product-detail table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
 .product-detail th, .product-detail td { padding: .8rem; text-align: left; border-bottom: 1px solid #ddd; overflow-wrap: anywhere; }
 .product-detail caption { text-align: left; font-weight: 700; padding: .8rem 0; }
+
+.buyer-intro { padding-top: 2rem; padding-bottom: 1.5rem; max-width: 1100px; }
+.buyer-intro h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.2; margin-bottom: 1rem; }
+.buyer-intro p, .buyer-questions p { line-height: 1.8; margin-bottom: 1rem; max-width: 85ch; }
+.buyer-intro a, .buyer-questions a { text-decoration: underline; }
+.buyer-questions { padding-top: 2rem; padding-bottom: 3rem; }
+.buyer-questions h2 { font-size: 1.8rem; margin-bottom: 1.5rem; }
+.buyer-questions h3 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; }
